@@ -116,3 +116,11 @@ Displays detailed employee information:
 - Add employee attrition forecasting
 - Integrate live data sources
 - Deploy using Power BI Service
+## Home Page
+<img width="1919" height="973" alt="Screenshot 2026-05-14 205402" src="https://github.com/user-attachments/assets/d6c57d5c-7b3a-48b2-af7f-b0fe30900d21" />
+
+## Action Page
+<img width="1919" height="973" alt="Screenshot 2026-05-14 205422" src="https://github.com/user-attachments/assets/71942cf7-bbf8-4e3e-80e8-be9bf78776cb" />
+
+## Detail Page
+<img width="1918" height="975" alt="Screenshot 2026-05-14 205328" src="https://github.com/user-attachments/assets/295fb739-4f24-472b-b025-842ff639fbfd" />
