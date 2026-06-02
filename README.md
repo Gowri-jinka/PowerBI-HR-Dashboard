@@ -6,6 +6,8 @@ This project is an interactive HR Analytics Dashboard developed using Power BI t
 
 The dashboard helps organizations make data-driven HR decisions through visual analysis and interactive reports.
 
+use this link to download the dataset: https://drive.google.com/file/d/1h4bvZlHJUFAYJ5CbleAmLr6muAX1Q7rm/view
+
 ---
 
 ## Objectives
@@ -20,7 +22,6 @@ The dashboard helps organizations make data-driven HR decisions through visual a
 
 ---
 
-## Dashboard Pages
 
 ### Home Page
 Provides an overall summary of HR data with:
