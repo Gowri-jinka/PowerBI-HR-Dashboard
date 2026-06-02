@@ -85,22 +85,6 @@ Displays detailed employee information:
 
 ---
 
-## Dashboard Screenshots
-
-### Home Page
-
-(Add screenshot)
-
-### Action Page
-
-(Add screenshot)
-
-### Detail Page
-
-(Add screenshot)
-
----
-
 ## Business Insights
 
 - Majority of employees belong to selected departments with varying satisfaction levels.
